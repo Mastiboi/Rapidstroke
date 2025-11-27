@@ -136,9 +136,9 @@ const RegisterScreen: React.FC<{}> = () => {
 
         // Use router.replace to prevent going back to the registration screen
         if (userData.role === "clinician" || userData.role === "radiologist") {
-          router.replace("RadioWelcome");
+          router.replace("./(auth)/RadioWelcome");
         } else {
-          router.replace("Main");
+          router.replace("./(auth)/MainPatientScreen");
         }
       } else {
         Alert.alert(
