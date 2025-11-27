@@ -23,7 +23,7 @@ const RadioWelcome: React.FC<{}> = () => {
 
   const handlePreviousRecords = () => {
     // Navigate to the patient records screen (adjust 'AllPatientRecords' path as needed)
-    router.push("AllPatientRecords");
+    router.push("./(auth)/AllPatientsRecords");
   };
 
   // --- Handlers for future features ---

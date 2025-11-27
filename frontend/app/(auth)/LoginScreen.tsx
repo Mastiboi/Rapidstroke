@@ -96,9 +96,9 @@ const LoginScreen: React.FC<{}> = () => {
           userData?.role === "clinician" ||
           userData?.role === "radiologist"
         ) {
-          router.replace("RadioWelcome");
+          router.replace("./(auth)/RadioWelcome");
         } else {
-          router.replace("Main");
+          router.replace("./(auth)/MainPatientScreen");
         }
       } else {
         Alert.alert(
@@ -215,7 +215,7 @@ const LoginScreen: React.FC<{}> = () => {
               <Text
                 style={styles.signupLink}
                 // Use the correct router path for registration screen
-                onPress={() => router.push("RegisterScreen")}
+                onPress={() => router.push("./(auth)/RegisterScreen")}
               >
                 Sign Up
               </Text>
