@@ -4,13 +4,13 @@ import {
   Text,
   StyleSheet,
   TouchableOpacity,
-  SafeAreaView,
   ScrollView,
   Image,
   Alert,
   ActivityIndicator,
   Modal, // Added Modal for better image viewing experience
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { useRouter } from "expo-router"; // <-- Added Expo Router Import
 import { Card, Button as PaperButton } from "react-native-paper"; // Renamed Button to PaperButton
 
